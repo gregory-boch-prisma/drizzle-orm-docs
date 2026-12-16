@@ -21,6 +21,10 @@ Prisma Postgres is a serverless database built on [unikernels](https://www.prism
   
 You can connect to it using either the [`node-postgres`](https://node-postgres.com/) or [`postgres.js`](https://github.com/porsager/postgres) drivers for PostgreSQL.
 
+<Callout title='tips'>
+If you don't have a database yet, run `npx create-db@latest --env .env`. It creates a temporary Prisma Postgres database without an account and writes `DATABASE_URL` to your `.env` file. The database is deleted after 72 hours unless you claim it with a free Prisma account, see the [create-db documentation](https://www.prisma.io/docs/postgres/npx-create-db).
+</Callout>
+
 <Callout type="info">
 Prisma Postgres also has a [serverless driver](https://www.prisma.io/docs/postgres/database/serverless-driver) that will be supported with Drizzle ORM in the future.
 </Callout>
